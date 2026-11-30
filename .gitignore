@@ -1,0 +1,10 @@
+data/
+cache/
+external/
+repro/
+__pycache__/
+*.pkl
+*.pyc
+*.zip
+*.bundle
+research/.submit.lock

@@ -1,0 +1,50 @@
+{
+ "where": "kaggle",
+ "python": "3.13.16",
+ "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+ "/etc/build_date": "20261117-122512",
+ "/etc/git_commit": "e1dbc17d22696985bdb211f21528cdaa04c319f5",
+ "env": {
+  "KAGGLE_KERNEL_RUN_TYPE": "Batch",
+  "KAGGLE_DOCKER_IMAGE": "gcr.io/kaggle-gpu-images/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "KAGGLE_CONTAINER_NAME": "kaggle_uxdGx1FFXwpmnfm0fFUHwgjVnz9FRPbcPniKpif0Q-375610185-webtier"
+ },
+ "packages": {
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "scipy": "1.16.3",
+  "scikit-learn": "1.6.1",
+  "scikit-image": "0.25.2",
+  "pillow": "13.0.0",
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "transformers": "5.20.2",
+  "huggingface-hub": "1.33.0",
+  "safetensors": "0.8.0",
+  "opencv-python": "4.14.0.94",
+  "opencv-python-headless": "4.14.0.94",
+  "opencv-contrib-python": "4.14.0.94",
+  "xformers": null,
+  "kaggle": "2.0.2"
+ },
+ "torch": {
+  "version": "2.11.0+cu130",
+  "cuda": "13.0",
+  "cudnn": 92700,
+  "gpu": "Tesla T4",
+  "n_gpu": 2
+ },
+ "resnet_weights": {
+  "ResNet18": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+  "ResNet34": "https://download.pytorch.org/models/resnet34-b627a593.pth",
+  "ResNet50": "https://download.pytorch.org/models/resnet50-0676ba61.pth"
+ },
+ "dinov2_main": {
+  "sha": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "date": "2026-06-03T15:28:49Z"
+ },
+ "sam_vit_huge": {
+  "sha": "87aecf0df4ce6b30cd7de76e87673c49644bdf67",
+  "lastModified": "2024-01-11T19:23:32.000Z"
+ }
+}

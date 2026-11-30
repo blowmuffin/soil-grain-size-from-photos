@@ -1,0 +1,9 @@
+ref,file,sha256,utc,score,note
+59024635,"final_w4_s0.56_ens_c0.2,0.63_top_g2w0_s20sam_c63_grfine",fcf880aff63361736d3e6dbf6ee31d2ee8825e54023b43cad9cfda51f4ec7d2c,2026-11-28 00:03:18,17.75340,"recorded 11-28 20:35 IST, after submission"
+59027731,"final_w4_s0.46_ens_c0.2,0.63_top_g2w0_s20sam_c63_grfine",4aadcc2a55535034b44c7c64ec8d85ff7f79df499133da9750fd86dfcec3c319,2026-11-28 01:08:00,19.17620,"recorded 11-28 20:35 IST, after submission"
+59027954,"final_w4_s0.56_dino_c0.2,0.63_top_g2w0_s20sam_c63_grfine",54b43a657b3ac16d72e698110e384ab972ade50a2857cccba36f750bae66488a,2026-11-28 01:14:02,18.26091,"recorded 11-28 20:35 IST, after submission"
+59055675,"final_w4_s0.56_ens_c0.2,0.63_top_ffclean_g2w0_s20sam_c63_grfine",3275f87e6874025d957d4d9dee32381b3bcf8381d1695193b26357a3e4eba946,2026-11-28 14:01:56,17.44042,"recorded 11-28 20:35 IST, after submission"
+59085269,"final_w4_s0.56_dino_c0.2,0.63_top_ffclean_g2w0_s20sam_c63_grfine",49df021ecce78f4451175f8f2f46c83f2a0054d0adda8579c59c2138ae5d3bb1,2026-11-29 04:56:54,17.94793,by 94675994 through submit.py
+59106767,"final_w4_s0.56_dino_c0.2,0.63_top_ffclean_g2w0_s20long_c63_grfine",fff90ab4587e6f39255521907685c57fdca4d4c4b04b8c4248e86bc78641a949,2026-11-29 13:59:34,17.20642,by 94675994 through submit.py
+59110535,"final_w4_ssize_dino_c0.2,0.63_top_ffclean_g2w0_s20long_c63_grfine",04ddb0f2f3e1411c3f8cd652ef9de664f206033659af497b7fdf5e8a0c7a7ad1,2026-11-29 15:33:53,17.20046,by 94675994 through submit.py
+59112580,"final_w4_ssize_dino_c0.2,0.63_top_nat2_ffclean_g2w0_s20long_c63_grfine",301becff377864dcab54c27f84ebdd51e2e9ef623eceaba0f2bfa12bfe09ecd6,2026-11-29 16:26:50,17.42624,by 94675994 through submit.py

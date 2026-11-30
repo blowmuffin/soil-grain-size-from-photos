@@ -1,0 +1,36 @@
+{
+ "where": "laptop",
+ "python": "3.13.7",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "env": {},
+ "packages": {
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "scikit-image": "0.26.0",
+  "pillow": "13.0.0",
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "transformers": null,
+  "huggingface-hub": null,
+  "safetensors": null,
+  "opencv-python": null,
+  "opencv-python-headless": "5.1.0.95",
+  "opencv-contrib-python": null,
+  "xformers": null,
+  "kaggle": "2.2.5"
+ },
+ "torch": {
+  "version": "2.15.0+cpu",
+  "cuda": null,
+  "cudnn": null,
+  "gpu": null,
+  "n_gpu": 0
+ },
+ "resnet_weights": {
+  "ResNet18": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+  "ResNet34": "https://download.pytorch.org/models/resnet34-b627a593.pth",
+  "ResNet50": "https://download.pytorch.org/models/resnet50-0676ba61.pth"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "ayushkasare/soil-sand-cnn7",
+ "title": "soil-sand-cnn7",
+ "code_file": "train.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "competition_sources": [
+  "soil-grain-size-from-photos"
+ ],
+ "dataset_sources": [
+  "ayushkasare/soil-src"
+ ],
+ "kernel_sources": [
+  "ayushkasare/soil-sand-prep"
+ ]
+}
